@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fcf5e4">
+  <title>Cặp Hình Nhỏ · Quyền riêng tư · Privacy</title>
+  <style>
+    * { box-sizing: border-box }
+    body {
+      margin: 0;
+      color: #123e3b;
+      background: radial-gradient(#86603420 1px, transparent 1px) 0 0 / 13px 13px, #fcf5e4;
+      font: 1rem/1.6 Nunito, ui-rounded, system-ui, sans-serif;
+      overflow-wrap: anywhere;
+    }
+    main { max-width: 44rem; margin: auto; padding: 0 clamp(.8rem, 4vw, 2rem) }
+    #en, #en:target ~ #vi { display: none }
+    #en:target { display: block }
+    a { color: #005951; font-weight: 700; text-underline-offset: .2em }
+    a:focus-visible { outline: 3px solid #a43423; outline-offset: .2rem }
+    nav, footer { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; padding: 1.3rem 0 }
+    nav { justify-content: space-between }
+    nav a { display: flex; align-items: center; min-height: 44px; text-decoration: none }
+    .brand { gap: .65rem; font-size: 1.17rem; font-weight: 800; color: #123e3b }
+    .cards { width: 2.6rem; height: 2.7rem; position: relative; flex: none }
+    .cards::before, .cards::after {
+      content: "";
+      position: absolute;
+      width: 1.35rem;
+      height: 1.8rem;
+      top: .18rem;
+      left: .2rem;
+      border: 2px solid #123e3b;
+      border-radius: .4rem;
+      transform: rotate(-17deg);
+      background: #ffd05f;
+    }
+    .cards::after {
+      content: "✦";
+      left: .85rem;
+      top: .43rem;
+      transform: rotate(10deg);
+      background: #00685e;
+      color: #fffef8;
+      text-align: center;
+      line-height: 1.8rem;
+    }
+    .language { padding: .4rem .9rem; border-radius: 2rem; background: #fffef8; border: 1px solid #759591 }
+    article {
+      background: #fffef8;
+      border: 1px solid #dad9c8;
+      border-radius: 1.4rem;
+      box-shadow: 0 3px #dad9c8;
+      overflow: hidden;
+    }
+    header, section { padding: 1.25rem clamp(1rem, 5vw, 2rem) }
+    header { background: #d7f1de; padding-block: 1.6rem }
+    section + section { border-top: 1px solid #dad9c8 }
+    h1, h2 { margin: 0; font-weight: 800; line-height: 1.3; text-wrap: balance }
+    h1 { font-size: clamp(1.5rem, 5vw, 2rem) }
+    h2 { font-size: 1.16rem }
+    p { margin: .4rem 0 0; color: #315450 }
+    strong { color: #123e3b }
+    .contact { background: #fff4cd }
+    .contact a, footer a { display: inline-block; max-width: 100%; padding: .6rem 0 }
+    footer { justify-content: center }
+  </style>
+</head>
+<body>
+<main>
+  <div id="en" lang="en">
+    <nav aria-label="Navigation">
+      <a class="brand" href="index.html#en"><span aria-hidden="true" class="cards"></span>Cặp Hình Nhỏ</a>
+      <a class="language" href="#vi" lang="vi" hreflang="vi">Tiếng Việt</a>
+    </nav>
+    <article>
+      <header>
+        <h1>Cặp Hình Nhỏ privacy policy</h1>
+        <p>You can play offline without an account. The game does not track you or include advertising or analytics tools.</p>
+      </header>
+      <section>
+        <h2>Data on your iPhone</h2>
+        <p>The game saves card positions, which cards are face up, moves, results for each board size, card color and timing preferences on your device. This lets you resume a game and check your records. The game does not send this data to the developer.</p>
+      </section>
+      <section>
+        <h2>Erasing game data</h2>
+        <p>Tap the gear to open <strong>Settings</strong>, then choose <strong>Erase game data → Erase permanently</strong>. This clears games, records and preferences for all three board sizes on this iPhone.</p>
+      </section>
+      <section>
+        <h2>TestFlight beta data</h2>
+        <p>During testing, Apple automatically collects and shares usage information and crash logs with the developer. Apple also passes along feedback you submit through TestFlight. These details may include your name and email address. The developer uses feedback to improve the game. <a href="https://www.apple.com/legal/privacy/data/en/test-flight/">TestFlight &amp; Privacy</a></p>
+      </section>
+      <section class="contact">
+        <h2>Privacy contact</h2>
+        <p>Email the developer with a question or a request to access or delete information you shared. The developer receives your email address, message and any attachments so they can respond.</p>
+        <a href="mailto:nguyenthidong6792@icloud.com">nguyenthidong6792@icloud.com</a>
+      </section>
+    </article>
+    <footer><a href="index.html#en">Game support</a></footer>
+  </div>
+  <div id="vi" lang="vi">
+    <nav aria-label="Điều hướng">
+      <a class="brand" href="index.html#vi"><span aria-hidden="true" class="cards"></span>Cặp Hình Nhỏ</a>
+      <a class="language" href="#en" lang="en" hreflang="en">English</a>
+    </nav>
+    <article>
+      <header>
+        <h1>Quyền riêng tư của Cặp Hình Nhỏ</h1>
+        <p>Bạn có thể chơi ngoại tuyến mà không cần tài khoản. Trò chơi không theo dõi bạn, không tích hợp quảng cáo hay công cụ phân tích.</p>
+      </header>
+      <section>
+        <h2>Dữ liệu trên iPhone</h2>
+        <p>Trò chơi lưu vị trí và trạng thái các thẻ, số lượt, kết quả từng mức, màu lưng thẻ và thời gian úp thẻ trên thiết bị. Nhờ đó, bạn có thể chơi tiếp và xem kỷ lục. Trò chơi không gửi các dữ liệu này cho nhà phát triển.</p>
+      </section>
+      <section>
+        <h2>Xóa dữ liệu trò chơi</h2>
+        <p>Chạm nút bánh răng để mở <strong>Tùy chọn</strong>, rồi chọn <strong>Xóa dữ liệu trò chơi → Xóa vĩnh viễn</strong>. Thao tác này xóa ván chơi, kỷ lục và tùy chọn của cả ba mức trên iPhone.</p>
+      </section>
+      <section>
+        <h2>Dữ liệu thử nghiệm qua TestFlight</h2>
+        <p>Trong thời gian thử nghiệm, Apple tự động thu thập và chia sẻ với nhà phát triển thông tin sử dụng và nhật ký sự cố. Apple cũng chuyển phản hồi bạn gửi qua TestFlight. Các thông tin này có thể kèm tên và email của bạn. Nhà phát triển dùng phản hồi để cải thiện trò chơi. <a href="https://www.apple.com/legal/privacy/data/vi/test-flight/">TestFlight và quyền riêng tư</a></p>
+      </section>
+      <section class="contact">
+        <h2>Liên hệ về quyền riêng tư</h2>
+        <p>Bạn có thể gửi câu hỏi hoặc yêu cầu xem hay xóa thông tin đã gửi cho nhà phát triển. Khi bạn gửi email, nhà phát triển nhận được địa chỉ email, nội dung thư và tệp bạn đính kèm để trả lời yêu cầu.</p>
+        <a href="mailto:nguyenthidong6792@icloud.com">nguyenthidong6792@icloud.com</a>
+      </section>
+    </article>
+    <footer><a href="index.html#vi">Hỗ trợ trò chơi</a></footer>
+  </div>
+</main>
+</body>
+</html>

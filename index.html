@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fcf5e4">
+  <title>Cặp Hình Nhỏ · Hỗ trợ · Support</title>
+  <style>
+    * { box-sizing: border-box }
+    body {
+      margin: 0;
+      color: #123e3b;
+      background: radial-gradient(#86603420 1px, transparent 1px) 0 0 / 13px 13px, #fcf5e4;
+      font: 1rem/1.6 Nunito, ui-rounded, system-ui, sans-serif;
+      overflow-wrap: anywhere;
+    }
+    main { max-width: 44rem; margin: auto; padding: 0 clamp(.8rem, 4vw, 2rem) }
+    #en, #en:target ~ #vi { display: none }
+    #en:target { display: block }
+    a { color: #005951; font-weight: 700; text-underline-offset: .2em }
+    a:focus-visible { outline: 3px solid #a43423; outline-offset: .2rem }
+    nav, footer { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; padding: 1.3rem 0 }
+    nav { justify-content: space-between }
+    nav a { display: flex; align-items: center; min-height: 44px; text-decoration: none }
+    .brand { gap: .65rem; font-size: 1.17rem; font-weight: 800; color: #123e3b }
+    .cards { width: 2.6rem; height: 2.7rem; position: relative; flex: none }
+    .cards::before, .cards::after {
+      content: "";
+      position: absolute;
+      width: 1.35rem;
+      height: 1.8rem;
+      top: .18rem;
+      left: .2rem;
+      border: 2px solid #123e3b;
+      border-radius: .4rem;
+      transform: rotate(-17deg);
+      background: #ffd05f;
+    }
+    .cards::after {
+      content: "✦";
+      left: .85rem;
+      top: .43rem;
+      transform: rotate(10deg);
+      background: #00685e;
+      color: #fffef8;
+      text-align: center;
+      line-height: 1.8rem;
+    }
+    .language { padding: .4rem .9rem; border-radius: 2rem; background: #fffef8; border: 1px solid #759591 }
+    article {
+      background: #fffef8;
+      border: 1px solid #dad9c8;
+      border-radius: 1.4rem;
+      box-shadow: 0 3px #dad9c8;
+      overflow: hidden;
+    }
+    header, section { padding: 1.25rem clamp(1rem, 5vw, 2rem) }
+    header { background: #d7f1de; padding-block: 1.6rem }
+    section + section { border-top: 1px solid #dad9c8 }
+    h1, h2 { margin: 0; font-weight: 800; line-height: 1.3; text-wrap: balance }
+    h1 { font-size: clamp(1.5rem, 5vw, 2rem) }
+    h2 { font-size: 1.16rem }
+    p { margin: .4rem 0 0; color: #315450 }
+    strong { color: #123e3b }
+    .contact { background: #fff4cd }
+    .contact a, footer a { display: inline-block; max-width: 100%; padding: .6rem 0 }
+    footer { justify-content: center }
+  </style>
+</head>
+<body>
+<main>
+  <div id="en" lang="en">
+    <nav aria-label="Navigation">
+      <a class="brand" href="index.html#en"><span aria-hidden="true" class="cards"></span>Cặp Hình Nhỏ</a>
+      <a class="language" href="#vi" lang="vi" hreflang="vi">Tiếng Việt</a>
+    </nav>
+    <article>
+      <header>
+        <h1>Cặp Hình Nhỏ support</h1>
+        <p>Play offline on an iPhone running iOS 17 or later. The game supports English and Vietnamese.</p>
+      </header>
+      <section class="contact">
+        <h2>Share feedback or ask for help</h2>
+        <p>Send feedback through TestFlight or email us. For a bug report, include the board size, iPhone model, iOS version and steps that led to the issue.</p>
+        <a href="mailto:nguyenthidong6792@icloud.com">nguyenthidong6792@icloud.com</a>
+      </section>
+      <section>
+        <h2>What counts as a move?</h2>
+        <p>Choose <strong>3 pairs</strong> to start with six cards. Flip two different cards to make one move. Matches stay face up with checkmarks. Match every pair in as few moves as possible to set a record.</p>
+      </section>
+      <section>
+        <h2>How can I get more time to see the pictures?</h2>
+        <p>Tap the gear to open <strong>Settings</strong>. Choose <strong>Slow</strong> to see mismatched cards for 1.8 seconds. With <strong>Tap to turn over</strong> or VoiceOver enabled, activate the message below the board to turn those cards face down before your next move.</p>
+      </section>
+      <section>
+        <h2>How do I resume a game?</h2>
+        <p>Your iPhone saves a separate game for <strong>3 pairs</strong>, <strong>6 pairs</strong> and <strong>8 pairs</strong>. Choose the same size again to pick up where you left off. <strong>Restart</strong> shuffles the current board for a new game and keeps your records.</p>
+      </section>
+      <section>
+        <h2>When does a game count toward my record?</h2>
+        <p>Match every pair, then open <strong>Records</strong> to see your fewest moves, moves in the last game and total games completed for each board size.</p>
+      </section>
+    </article>
+    <footer><a href="privacy.html#en">Privacy policy</a></footer>
+  </div>
+  <div id="vi" lang="vi">
+    <nav aria-label="Điều hướng">
+      <a class="brand" href="index.html#vi"><span aria-hidden="true" class="cards"></span>Cặp Hình Nhỏ</a>
+      <a class="language" href="#en" lang="en" hreflang="en">English</a>
+    </nav>
+    <article>
+      <header>
+        <h1>Hỗ trợ Cặp Hình Nhỏ</h1>
+        <p>Chơi ngoại tuyến trên iPhone chạy iOS 17 trở lên. Trò chơi hỗ trợ tiếng Việt và tiếng Anh.</p>
+      </header>
+      <section class="contact">
+        <h2>Gửi phản hồi hoặc yêu cầu hỗ trợ</h2>
+        <p>Gửi phản hồi qua TestFlight hoặc viết email cho chúng tôi. Khi báo lỗi, vui lòng ghi rõ mức chơi, mẫu iPhone, phiên bản iOS và các bước dẫn đến lỗi.</p>
+        <a href="mailto:nguyenthidong6792@icloud.com">nguyenthidong6792@icloud.com</a>
+      </section>
+      <section>
+        <h2>Một lượt được tính thế nào?</h2>
+        <p>Chọn <strong>3 cặp</strong> để bắt đầu với 6 thẻ. Lật hai thẻ khác nhau để hoàn thành một lượt. Hai thẻ giống hình sẽ giữ mở và có dấu tích. Ghép đủ các cặp với ít lượt nhất để lập kỷ lục.</p>
+      </section>
+      <section>
+        <h2>Làm sao để xem hình lâu hơn?</h2>
+        <p>Chạm nút bánh răng để mở <strong>Tùy chọn</strong>. Chọn <strong>Chậm</strong> để xem hai hình khác nhau trong 1,8 giây. Khi chọn <strong>Chạm để úp</strong> hoặc dùng VoiceOver, hãy kích hoạt thông báo dưới bàn chơi để úp hai thẻ rồi lật tiếp.</p>
+      </section>
+      <section>
+        <h2>Làm sao để chơi tiếp ván trước?</h2>
+        <p>Mỗi mức <strong>3 cặp</strong>, <strong>6 cặp</strong> và <strong>8 cặp</strong> lưu một ván riêng trên iPhone. Chọn lại mức đó để chơi tiếp. <strong>Chơi lại</strong> xáo thẻ cho ván mới ở mức hiện tại và giữ kỷ lục của bạn.</p>
+      </section>
+      <section>
+        <h2>Khi nào trò chơi ghi nhận kỷ lục?</h2>
+        <p>Ghép đủ các cặp rồi mở <strong>Kỷ lục</strong> để xem số lượt ít nhất, số lượt của ván gần nhất và tổng số ván đã hoàn thành ở từng mức.</p>
+      </section>
+    </article>
+    <footer><a href="privacy.html#vi">Chính sách quyền riêng tư</a></footer>
+  </div>
+</main>
+</body>
+</html>
